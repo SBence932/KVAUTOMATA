@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>KV automata</h1>
+
+    Ital:
+    <select id="ital">
+        <option value="K1">Espresso</option>
+        <option value="K2">Cappuccino</option>
+        <option value="T1">Zöld tea</option>
+    </select>
+
+    <br><br>
+
+    Méret:
+    <select id="meret">
+        <option value="S">Kicsi</option>
+        <option value="M">Közepes</option>
+        <option value="L">Nagy</option>
+    </select>
+
+    <br><br>
+
+    Pénzed:
+    <input type="number" id="egyenleg">
+
+    <br><br>
+
+    <button onclick="vasarlas()">Vásárlás</button>
+
+    <h2 id="eredmeny"></h2>
+
+    <script src="kv_automata_feladat2.js"></script>
+
+
+</body>
+</html>
